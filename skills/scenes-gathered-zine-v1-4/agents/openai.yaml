@@ -1,0 +1,4 @@
+interface:
+  display_name: "实景拼贴 · Gathered Scenes v1.4"
+  short_description: "以自适应印刷色、真实照片与手撕纸边界生成系列化纸像海报"
+  default_prompt: "Use $scenes-gathered-zine-v1-4 to transform these photos into a cohesive 3:5 paper-poster series with source-adaptive print color, protected native colors, simplified illustration, and visible hand-torn fibrous edges."

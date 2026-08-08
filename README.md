@@ -8,6 +8,8 @@
 
 **作者 / Author · Zeejay0**
 
+**自适应配色 v1.4 fork 维护 / Maintained by · kzzzp**
+
 [English](README.en.md) · [两种创作路径](#两种创作路径) · [开始使用](#开始使用) · [作品档案](#作品档案)
 
 </div>
@@ -35,6 +37,7 @@
 - **真景为锚**：真实场景不是装饰素材，而是作品的事实基础。
 - **插画成场**：插画扩展照片尚未说完的空间，而不是描摹照片。
 - **色彩成结构**：高纯度色彩负责平衡、方向和视觉重心。
+- **颜色有归属**：原片颜色保留事实，纸面印刷色从场景或系列色域中选择，不机械套用固定红色。
 - **纸面会呼吸**：留白参与叙事，复杂信息被压缩成少量清楚的形。
 - **边界有触感**：撕纸、纤维、干墨与印刷误差构成材料语言。
 
@@ -50,20 +53,30 @@
 | **照片的角色** | 成为最终海报中的真实视觉锚点 | 只作为语义与情绪来源，不进入成品 |
 | **转化方式** | 摄影、抽象插画、结构性色彩与手撕边界共同构图 | 从事实中提取命题、张力与视觉隐喻，重新创作 |
 | **结果** | 真实而克制的纸感拼贴海报 | 表达优先的极简编辑插画 |
-| **调用名称** | `$scenes-gathered-zine-v1-3` | `$scene-distillation-zine-v1-3` |
+| **调用名称** | `$scenes-gathered-zine-v1-4` | `$scene-distillation-zine-v1-3` |
 
 ### 01 · 实景拼贴
 
-`scenes-gathered-zine-v1-3` 保留照片中不可替代的现场关系，以真实摄影作为锚点，让源自原图的抽象形状、单一高纯度色彩与可见的手撕纤维边缘向纸面延伸。
+`scenes-gathered-zine-v1-4` 保留照片中不可替代的现场关系，以真实摄影作为锚点，让源自原图的抽象形状、自适应单一印刷色与可见的手撕纤维边缘向纸面延伸。它会区分原片已有颜色和新增纸面颜色，避免把红色物体、夕阳或肤色自动扩散成整张作品的固定强调色。
 
 它适合这样的请求：
 
 ```text
-用 $scenes-gathered-zine-v1-3 把这张照片做成一张拾景纸刊海报。
+用 $scenes-gathered-zine-v1-4 把这张照片做成一张拾景纸刊海报。
 保留人物与海岸线的关系，文字用中文。
 ```
 
-[阅读完整 Skill](skills/scenes-gathered-zine-v1-3/SKILL.md)
+[阅读完整 Skill](skills/scenes-gathered-zine-v1-4/SKILL.md)
+
+### v1.4 自适应配色
+
+- 先区分摄影窗口中的真实颜色与纸面新增印刷色；
+- 为单张照片比较多个候选色，不默认选择番茄红或珊瑚红；
+- 批量处理时建立系列色卡，统一纸张、字体、印刷工艺和明度层级，而不是强迫每张都有同一种亮色；
+- 黑天鹅红喙、红色雕塑、红色车辆或暖色夕阳可保留在真实照片中，但不会自动延伸为外围图形；
+- 输出前检查颜色泄漏，并校验最终画布是否为精确 3:5。
+
+旧版 `scenes-gathered-zine-v1-3` 仍保留在仓库中，供既有调用兼容使用。
 
 ### 02 · 影像蒸馏
 
@@ -135,9 +148,9 @@
 克隆仓库，然后把需要的 Skill 复制到 Codex Skills 目录：
 
 ```bash
-git clone https://github.com/Zeejay0/gathered-scenes-zine-skill.git
+git clone https://github.com/kzzzp/gathered-scenes-zine-skill.git
 mkdir -p ~/.codex/skills
-cp -R gathered-scenes-zine-skill/skills/scenes-gathered-zine-v1-3 ~/.codex/skills/
+cp -R gathered-scenes-zine-skill/skills/scenes-gathered-zine-v1-4 ~/.codex/skills/
 cp -R gathered-scenes-zine-skill/skills/scene-distillation-zine-v1-3 ~/.codex/skills/
 ```
 
@@ -162,9 +175,10 @@ gathered-scenes-zine-skill/
 ├── examples/
 │   └── README.md
 └── skills/
-    ├── scenes-gathered-zine-v1-3/
+    ├── scenes-gathered-zine-v1-4/
     │   ├── SKILL.md
     │   └── agents/openai.yaml
+    ├── scenes-gathered-zine-v1-3/   # 旧版兼容
     └── scene-distillation-zine-v1-3/
         ├── SKILL.md
         └── agents/openai.yaml
