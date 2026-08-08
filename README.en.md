@@ -8,6 +8,8 @@ Turning ordinary scenes into pages worth lingering over.
 
 **Author · Zeejay0**
 
+**Color-adaptive v1.4 fork maintained by · kzzzp**
+
 [简体中文](README.md) · [Two creative paths](#two-creative-paths) · [Get started](#get-started) · [Scene archive](#scene-archive)
 
 </div>
@@ -28,7 +30,7 @@ The photograph provides the facts. Art direction decides how they remain.
 photograph → observe → extract relationships → choose a path → bind a new page
 ```
 
-The visual system follows five principles: truthful photography as an anchor, illustration as a field, color as structure, negative space as an active voice, and tactile paper boundaries as material language.
+The visual system follows six principles: truthful photography as an anchor, illustration as a field, color as structure, explicit color ownership, negative space as an active voice, and tactile paper boundaries as material language. Native photographic color preserves fact; the added print hue is selected from the scene or a coherent series palette instead of a fixed red accent.
 
 ![We collect fragments of the world and bind fleeting moments into a new page](assets/brand/gathered-scenes-manifesto.jpg)
 
@@ -39,18 +41,28 @@ The visual system follows five principles: truthful photography as an anchor, il
 | **Best for** | Keeping the source photograph and its identity | Creating a fully independent illustrated artwork |
 | **Role of the photo** | A truthful visual anchor in the final poster | Semantic and emotional evidence only; no source pixels remain |
 | **Method** | Photography, source-derived abstraction, structural color, and torn paper | Proposition, tension, visual metaphor, paper, color, and authorial type |
-| **Skill** | `$scenes-gathered-zine-v1-3` | `$scene-distillation-zine-v1-3` |
+| **Skill** | `$scenes-gathered-zine-v1-4` | `$scene-distillation-zine-v1-3` |
 
 ### 01 · 实景拼贴 / Gathered Scenes
 
-`scenes-gathered-zine-v1-3` keeps the photograph's irreplaceable spatial relationships. It extends the scene through simplified abstract forms, one high-chroma structural hue, active negative space, and a visible hand-torn fibrous edge.
+`scenes-gathered-zine-v1-4` keeps the photograph's irreplaceable spatial relationships. It extends the scene through simplified abstract forms, one source-adaptive structural print hue, active negative space, and a visible hand-torn fibrous edge. It separates native photographic color from added paper graphics so a red object, warm sunset, or skin tone does not automatically become a repeated house accent.
 
 ```text
-Use $scenes-gathered-zine-v1-3 to turn this photo into a Gathered Scenes poster.
+Use $scenes-gathered-zine-v1-4 to turn these photos into a cohesive Gathered Scenes poster series.
 Preserve the relationship between the figure and the shoreline.
 ```
 
-[Read the full skill](skills/scenes-gathered-zine-v1-3/SKILL.md)
+[Read the full skill](skills/scenes-gathered-zine-v1-4/SKILL.md)
+
+### What changed in v1.4
+
+- Assign native photographic colors and the added print hue separate ownership.
+- Compare several source-aware hue candidates instead of defaulting to tomato red or coral.
+- For batches, keep paper, type, print process, and tonal hierarchy consistent while allowing source-compatible hue variation.
+- Keep a red beak, sculpture, vehicle, sunset, or other warm source color inside the truthful photo anchor unless it is deliberately selected as the structural print hue.
+- Audit color leakage and verify an exact 3:5 final canvas before delivery.
+
+The legacy `scenes-gathered-zine-v1-3` folder remains available for compatibility.
 
 ### 02 · 影像蒸馏 / Scene Distillation
 
@@ -116,9 +128,9 @@ The seated posture and winter colors become loose paper fragments; open paper pr
 Clone the repository and copy either or both skills into the Codex Skills directory:
 
 ```bash
-git clone https://github.com/Zeejay0/gathered-scenes-zine-skill.git
+git clone https://github.com/kzzzp/gathered-scenes-zine-skill.git
 mkdir -p ~/.codex/skills
-cp -R gathered-scenes-zine-skill/skills/scenes-gathered-zine-v1-3 ~/.codex/skills/
+cp -R gathered-scenes-zine-skill/skills/scenes-gathered-zine-v1-4 ~/.codex/skills/
 cp -R gathered-scenes-zine-skill/skills/scene-distillation-zine-v1-3 ~/.codex/skills/
 ```
 
